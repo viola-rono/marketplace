@@ -43,4 +43,4 @@ if (-not $remoteUrl) {
 Write-Host "Pushing to GitHub..."
 & $git push -u origin main
 
-Write-Host "✓ Code pushed to GitHub successfully!"
+Write-Host "Code pushed to GitHub successfully!"
